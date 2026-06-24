@@ -48,6 +48,7 @@ impl Default for Quad {
                 color: Color::TRANSPARENT,
                 width: 0.0,
                 radius: 0.0.into(),
+                ..Default::default()
             },
             quad_shadow: Shadow::default(),
 
@@ -56,6 +57,7 @@ impl Default for Quad {
                 color: Color::TRANSPARENT,
                 width: 0.0,
                 radius: 0.0.into(),
+                ..Default::default()
             },
             bg_shadow: Shadow::default(),
         }

@@ -260,6 +260,7 @@ where
                         radius: border_radius.into(),
                         width: style_sheet.border_width,
                         color: style_sheet.border_color.unwrap_or(Color::BLACK),
+                        ..Default::default()
                     },
                     shadow: Shadow::default(),
                     ..renderer::Quad::default()

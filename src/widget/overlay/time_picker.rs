@@ -855,6 +855,7 @@ where
                         radius: style_sheet[&style_state].border_radius.into(),
                         width: style_sheet[&style_state].border_width,
                         color: style_sheet[&style_state].border_color,
+                        ..Default::default()
                     },
                     ..renderer::Quad::default()
                 },
@@ -916,6 +917,7 @@ where
                         radius: style_sheet[&StyleState::Focused].border_radius.into(),
                         width: style_sheet[&StyleState::Focused].border_width,
                         color: style_sheet[&StyleState::Focused].border_color,
+                        ..Default::default()
                     },
                     ..renderer::Quad::default()
                 },
@@ -935,6 +937,7 @@ where
                         radius: style_sheet[&StyleState::Focused].border_radius.into(),
                         width: style_sheet[&StyleState::Focused].border_width,
                         color: style_sheet[&StyleState::Focused].border_color,
+                        ..Default::default()
                     },
                     ..renderer::Quad::default()
                 },
@@ -1617,6 +1620,7 @@ fn draw_digital_clock<Message, Theme>(
                             .get(&style_state)
                             .expect("Style Sheet not found.")
                             .border_color,
+                        ..Default::default()
                     },
                     ..renderer::Quad::default()
                 },

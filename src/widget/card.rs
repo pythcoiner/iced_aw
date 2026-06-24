@@ -609,6 +609,7 @@ where
                         radius: style_sheet.border_radius.into(),
                         width: style_sheet.border_width,
                         color: style_sheet.border_color,
+                        ..Default::default()
                     },
                     shadow: Shadow::default(),
                     snap: false,
@@ -625,6 +626,7 @@ where
                         radius: style_sheet.border_radius.into(),
                         width: style_sheet.border_width,
                         color: style_sheet.border_color,
+                        ..Default::default()
                     },
                     shadow: Shadow::default(),
                     snap: false,
@@ -889,6 +891,7 @@ fn draw_head<Message, Theme, Renderer>(
                     radius: border_radius.into(),
                     width: 0.0,
                     color: Color::TRANSPARENT,
+                    ..Default::default()
                 },
                 shadow: Shadow::default(),
                 snap: false,
@@ -912,6 +915,7 @@ fn draw_head<Message, Theme, Renderer>(
                     radius: (0.0).into(),
                     width: 0.0,
                     color: Color::TRANSPARENT,
+                    ..Default::default()
                 },
                 shadow: Shadow::default(),
                 snap: false,
@@ -980,6 +984,7 @@ fn draw_body<Message, Theme, Renderer>(
                     radius: (0.0).into(),
                     width: 0.0,
                     color: Color::TRANSPARENT,
+                    ..Default::default()
                 },
                 shadow: Shadow::default(),
                 snap: false,
@@ -1030,6 +1035,7 @@ fn draw_foot<Message, Theme, Renderer>(
                     radius: style.border_radius.into(),
                     width: 0.0,
                     color: Color::TRANSPARENT,
+                    ..Default::default()
                 },
                 shadow: Shadow::default(),
                 snap: false,

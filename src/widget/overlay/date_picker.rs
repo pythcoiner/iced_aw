@@ -823,6 +823,7 @@ where
                         radius: style_sheet[&style_state].border_radius.into(),
                         width: style_sheet[&style_state].border_width,
                         color: style_sheet[&style_state].border_color,
+                        ..Default::default()
                     },
                     ..renderer::Quad::default()
                 },
@@ -896,6 +897,7 @@ where
             radius: style_sheet[&StyleState::Focused].border_radius.into(),
             width: style_sheet[&StyleState::Focused].border_width,
             color: style_sheet[&StyleState::Focused].border_color,
+            ..Default::default()
         };
 
         // Buttons are not focusable right now...
@@ -1323,6 +1325,7 @@ fn month_year(
                             .get(&style_state)
                             .expect("Style Sheet not found.")
                             .border_color,
+                        ..Default::default()
                     },
                     shadow: Shadow::default(),
                     snap: false,
@@ -1512,6 +1515,7 @@ fn day_table(
                         radius: (bounds.height / 2.0).into(),
                         width: 0.0,
                         color: Color::TRANSPARENT,
+                        ..Default::default()
                     },
                     shadow: Shadow::default(),
                     snap: false,
@@ -1540,6 +1544,7 @@ fn day_table(
                                 .get(&StyleState::Focused)
                                 .expect("Style Sheet not found.")
                                 .border_color,
+                            ..Default::default()
                         },
                         shadow: Shadow::default(),
                         snap: false,

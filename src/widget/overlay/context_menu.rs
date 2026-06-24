@@ -128,6 +128,7 @@ where
                     radius: (0.0).into(),
                     width: 0.0,
                     color: Color::TRANSPARENT,
+                    ..Default::default()
                 },
                 ..Default::default()
             },

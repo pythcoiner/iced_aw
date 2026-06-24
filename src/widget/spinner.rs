@@ -94,6 +94,7 @@ fn fill_circle(
                     radius: radius.into(),
                     width: 0.0,
                     color: Color::TRANSPARENT,
+                    ..Default::default()
                 },
                 ..Default::default()
             },

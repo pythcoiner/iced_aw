@@ -1132,6 +1132,7 @@ where
                         radius: (3.0).into(),
                         width: 0.0,
                         color: Color::TRANSPARENT,
+                        ..Default::default()
                     },
                     shadow: Shadow::default(),
                     snap: false,
@@ -1169,6 +1170,7 @@ where
                         radius: (3.0).into(),
                         width: 0.0,
                         color: Color::TRANSPARENT,
+                        ..Default::default()
                     },
                     shadow: Shadow::default(),
                     snap: false,

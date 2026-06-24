@@ -309,6 +309,7 @@ where
                         radius: (0.0).into(),
                         width: style_sheet.border_width,
                         color: style_sheet.border_color,
+                        ..Default::default()
                     },
                     ..renderer::Quad::default()
                 },

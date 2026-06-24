@@ -339,6 +339,7 @@ pub fn draw<T, R, Message>(
                     radius: slider.border_radius.into(),
                     width: slider.border_width,
                     color: slider.border_color,
+                    ..Default::default()
                 },
                 shadow: Shadow::default(),
                 ..Default::default()
@@ -355,6 +356,7 @@ pub fn draw<T, R, Message>(
                     radius: slider.border_radius.into(),
                     width: 0.0,
                     color: Color::TRANSPARENT,
+                    ..Default::default()
                 },
                 shadow: Shadow::default(),
                 ..Default::default()

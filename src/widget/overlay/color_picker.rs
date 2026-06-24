@@ -918,6 +918,7 @@ where
                         radius: style_sheet[&style_state].border_radius.into(),
                         width: style_sheet[&style_state].border_width,
                         color: style_sheet[&style_state].border_color,
+                        ..Default::default()
                     },
                     ..renderer::Quad::default()
                 },
@@ -1234,6 +1235,7 @@ fn block2<Message, Theme>(
                         radius: style_sheet[&StyleState::Focused].border_radius.into(),
                         width: style_sheet[&StyleState::Focused].border_width,
                         color: style_sheet[&StyleState::Focused].border_color,
+                        ..Default::default()
                     },
                     ..renderer::Quad::default()
                 },
@@ -1252,6 +1254,7 @@ fn block2<Message, Theme>(
                         radius: style_sheet[&StyleState::Focused].border_radius.into(),
                         width: style_sheet[&StyleState::Focused].border_width,
                         color: style_sheet[&StyleState::Focused].border_color,
+                        ..Default::default()
                     },
                     ..renderer::Quad::default()
                 },
@@ -1527,6 +1530,7 @@ fn rgba_color(
                             .expect("Style Sheet not found.")
                             .bar_border_width,
                         color: Color::TRANSPARENT,
+                        ..Default::default()
                     },
                     ..renderer::Quad::default()
                 },
@@ -1553,6 +1557,7 @@ fn rgba_color(
                             .get(&bar_style_state)
                             .expect("Style Sheet not found.")
                             .bar_border_color,
+                        ..Default::default()
                     },
                     ..renderer::Quad::default()
                 },
@@ -1600,6 +1605,7 @@ fn rgba_color(
                             .get(&StyleState::Focused)
                             .expect("Style Sheet not found.")
                             .border_color,
+                        ..Default::default()
                     },
                     ..renderer::Quad::default()
                 },
@@ -1696,6 +1702,7 @@ fn hex_text(
                     radius: style_sheet[&hex_text_style_state].bar_border_radius.into(),
                     width: style_sheet[&hex_text_style_state].bar_border_width,
                     color: style_sheet[&hex_text_style_state].bar_border_color,
+                    ..Default::default()
                 },
                 ..renderer::Quad::default()
             },

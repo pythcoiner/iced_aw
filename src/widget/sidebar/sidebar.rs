@@ -616,6 +616,7 @@ where
                         radius: (0.0).into(),
                         width: style_sheet.border_width,
                         color: style_sheet.border_color.unwrap_or(Color::TRANSPARENT),
+                        ..Default::default()
                     },
                     shadow: Shadow::default(),
                     ..Default::default()
@@ -964,6 +965,7 @@ fn draw_tab<Theme, Renderer>(
                         radius: style.icon_border_radius,
                         width: style.border_width,
                         color: style.border_color.unwrap_or(Color::TRANSPARENT),
+                        ..Default::default()
                     },
                     shadow: Shadow::default(),
                     ..Default::default()
@@ -992,6 +994,7 @@ fn draw_tab<Theme, Renderer>(
                     radius: (0.0).into(),
                     width: style.tab_label_border_width,
                     color: style.tab_label_border_color,
+                    ..Default::default()
                 },
                 shadow: Shadow::default(),
                 ..Default::default()
